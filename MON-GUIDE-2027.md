@@ -38,7 +38,21 @@ Ouvrir le terminal de l'ordinateur et taper ces 3 lignes l'une après l'autre :
 
 ---
 
-## PARTIE 5 : MON JOURNAL DE BORD (POUR QUE CLAUDE APPRENNE)
+## PARTIE 5 : MON JOURNAL DE BORD (POUR QUE CLAUDE APPRENNE)---
+
+## PARTIE 6 : MON RÔLE HUMAIN & MON FILTRE DE JUGEMENT
+
+### 1. Règle d'intégration de mon avis personnel (Pour Claude)
+Avant de calculer un trade, demande-moi toujours : *"Quelle est ton intuition ou ton observation personnelle sur cette nouvelle aujourd'hui ?"*
+- Si mon jugement humain contredit ton analyse technique ou signale un doute, **annule le trade automatiquement** (priorité absolue au bon sens humain).
+- Intègre mon commentaire dans la colonne "Ce que Claude a appris" du journal de bord pour comparer mes intuitions aux résultats réels.
+
+### 2. Mes 4 règles d'or humaines (À vérifier en 10 secondes avant de cliquer)
+1. **Le test du sommeil :** Si perdre le montant du Stop-Loss m'empêche de dormir ce soir, je divise la taille de l'achat par deux.
+2. **Zéro mouvement aux heures folles :** Aucun ordre entre 9 h 30 et 9 h 45, ni entre 15 h 45 et 16 h 00 (heure de Montréal).
+3. **Stop-Loss intouchable :** Une fois l'ordre validé dans Wealthsimple, je ne baisse jamais mon Stop-Loss pour "espérer que ça remonte".
+4. **Savoir dire Non :** Si le marché panique sans raison claire, je garde mon argent en sécurité (cash) et je ferme l'écran.
+
 *(Claude remplira ce tableau après chaque trade pour corriger ses erreurs)*
 
 | Date | Action | Prix Achat | Prix Vente | Gain ou Perte ($) | Ce que Claude a appris |
